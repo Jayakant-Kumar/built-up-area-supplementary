@@ -76,23 +76,24 @@ selected band.
 ## Quantitative Error Analysis
 
 The table below summarizes the statistical error metrics for facade width and
-built-up area estimation across the 22 evaluated buildings (two orthogonal
-facades each). Errors are computed with respect to tape-measured ground truth.
+built-up area estimation across the 21 evaluated buildings (two orthogonal
+facades each). Errors are absolute percentage errors with respect to
+tape-measured ground truth.
 
 | Error Metric | Estimated Width Error (%) | Estimated Built-Up Area Error (%) |
 |:------------:|:-------------------------:|:---------------------------------:|
-| Mean error (μₑ) | 2.414 | 3.409 |
-| Standard deviation error (σₑ) | 1.741 | 2.458 |
-| Maximum error (eₘₐₓ) | 6.822 | 8.256 |
-| Root mean square error (RMSE) | 2.965 | 4.170 |
-| 95% confidence interval of μₑ | 1.89–2.94 | 2.32–4.50 |
+| MAPE (μₑ) | 2.257 | 3.481 |
+| Standard deviation error (σₑ) | 1.601 | 2.495 |
+| Maximum error (eₘₐₓ) | 5.337 | 8.256 |
+| Root mean square error (RMSE) | 2.756 | 4.248 |
+| 95% confidence interval of μₑ | 1.76–2.76 | 2.35–4.62 |
 
 ---
 
 ## Repository Contents
 
 - `supplementary_material.pdf`  
-  Per-building results for all 22 buildings: for each facade, the RGB frame,
+  Per-building results for all 21 buildings: for each facade, the RGB frame,
   the facade mask with the selected band, ToF depth, actual and predicted
   width, and width error; the built-up area and its error for each building;
   and a summary table of the error metrics.
